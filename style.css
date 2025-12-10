@@ -1,0 +1,650 @@
+@import url('https://fonts.googleapis.com/css2?family=Alan+Sans:wght@300..900&family=Instrument+Serif:ital@0;1&family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Lobster&family=Open+Sans:ital,wght@0,300..800;1,300..800&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Roboto:wght@100..900&family=Science+Gothic:wght@100..900&family=Special+Gothic+Condensed+One&family=Work+Sans:ital,wght@0,100..900;1,100..900&display=swap');
+
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+     font-family: "Alan Sans", sans-serif;
+     text-decoration: none;
+     list-style: none;
+   a{
+    color: white;
+   }
+    }
+
+/* header section start  */
+.header{
+    display: flex;
+    position: relative;
+ 
+}
+.logo img{
+    height: 49px;
+    width: 260px;
+    position: absolute;
+    left: 50px;
+    padding-top: 10px;
+}
+.navbar ul{
+display: flex;
+padding-top: 10px;
+position: absolute;
+left: 450px;
+gap: 20px;
+padding-top: 20px;
+text-transform: uppercase;
+ 
+}
+
+.rightside{
+   display: flex;
+   position: absolute;
+   right: 100px;
+    gap: 10px;
+    padding-top: 20px;
+
+}
+.toggle{
+    display: none;
+}
+.rightside img{
+    height: 30px;
+    width: 30px;
+   
+}
+.btn{
+    background-color: black;
+    color: white;
+    height: 35px;
+    width: 120px;
+    border: none;
+}
+.hero{
+    height: 500px;
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    position: relative;
+    gap: 10px;
+}
+h1{
+    text-transform: uppercase;
+    font-weight: 700;
+    font-size: 2rem;
+    color:#fff
+}
+.book{
+    font-weight: bold;
+    color:#fff
+
+
+}
+.btn2{
+    background-color: #fff;
+    border: none;
+    padding: 10px 15px;
+    
+}
+.container:before{
+    content: "";
+    background-image: url(images/banner.png);
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+    height: 500px;
+    width: 100%;
+    position: absolute;
+    opacity: 0.8;
+}
+
+.blog-card{
+    display: grid;
+    grid-template-columns: repeat(3,1fr);
+    padding: 20px 60px;
+    gap: 10px;
+}
+
+.card-one{
+    height: 500px;
+    width: 400px;
+    display: flex;
+    flex-direction: column;
+    position: relative;
+    gap: 10px;
+    transition:  0.1s;
+}
+.card-one:hover{
+    transform: scale(1.01);
+}
+.card-one img{
+    width: 399px;
+    height: 250px;
+}
+
+.pic{
+    height: 30px;
+    width: 30px;
+    background-color: black;
+    border-radius: 25px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+     position: absolute;
+    left: 10px;
+    top: 30px;
+}
+h3{
+    position: absolute;
+    left:10px;
+    top: 260px;
+}
+.pic img{
+    height: 20px;
+    width: 20px;
+  
+   
+}
+.name{
+    position: absolute;
+    top: 35px;
+    left: 50px;
+    font-weight: bold;
+}
+.profile{
+    display: flex;
+    position: relative;
+    top: 10px;
+}
+.date{
+     font-size: 12px; 
+}
+.share{
+    font-size: 12px;
+    display: flex;
+    position: absolute;
+    left: 200px;
+    gap: 10px;
+    top: 35px;
+}
+.share img{
+    height:20px;
+    width: 20px;
+}
+.detaile{
+    position: absolute;
+    top: 350px;
+    text-align: justify;
+  
+}
+.view{
+    position: absolute;
+    top: 450px;
+   width: 80px;
+   height: 30px;
+   border: none;
+   background-color: white;
+   border-bottom: 2px solid black;
+
+}
+.load{
+    padding: 10px 30px;
+    position: absolute;
+    font-weight: bold;
+    color: #121416;
+    top: 2070px;
+    left: 600px;
+
+}
+
+/* banner section start from here  */
+
+
+.banner{
+    height: 400px;
+    width: 100%;
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    color: #fff;
+    text-align: center;
+    gap: 10px;
+    margin-top: 100px ;
+  
+   
+}
+.banner::before{
+    content: "";
+    background-image: url(images/banner.png);
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+    height: 400px;
+    width: 100%;
+    position: absolute;
+    z-index: -1;
+}
+
+/* destinaiton section start here  */
+
+.destination{
+    height: 250px;
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    margin-top: 100px;
+    position: relative;
+    padding: 0 10px 0 10px;
+    /* border: 2px solid; */
+
+}
+.top{
+    font-weight: 400;
+    color: #000000;
+
+}
+.image-section{
+ 
+   display: grid;
+    grid-template-columns: repeat(5, 1fr);
+    grid-template-rows: repeat(5,180px);
+    gap: 5px;
+}
+.section1{
+ 
+    display: flex;
+ 
+ 
+}
+.section1 img{
+    width: 270px;
+}
+.section2{
+   
+    display: flex;
+ 
+}
+.section2 img{
+    width: 270px;
+}
+.section3{
+  
+    display: flex;
+ 
+}
+.section3 img{
+    width: 270px;
+    
+}
+.section4{
+   
+    display: flex;
+ 
+}
+.section4 img{
+    width: 270px;
+
+}
+.section5{
+  
+    display: flex;
+ 
+}
+.section5 img{
+    width: 220px;
+
+}
+
+/* destinaiton section end here  */
+
+
+
+/* <!-- catogary section staarat here  --> */
+
+.catagory-section{
+    height: 80vh;
+    width: 100%;
+    margin-top: 20px;
+    position: relative;
+}
+.catagory{
+    margin-top: 50px;
+    height: 40px;
+    width: 100%;
+    /* border: 1px solid; */
+    padding-left: 10px;
+ 
+  
+}
+.catagory ul{
+    display: flex;
+    padding-top: 10px;
+    justify-content: start;
+    align-items: center;
+    gap: 30px;
+    border-bottom: 1px solid #d6d6d6;
+    padding-bottom: 5px;
+}
+.line{
+  border-bottom: 2px solid black;
+  padding-bottom: 5px;
+  font-weight: bold;
+}
+
+.grid-container1{
+    border: 1px solid #d6d6d6;
+    height: 450px;
+    width: 60%;
+    display: flex;
+    margin-top: 10px;
+    border: 1px solidd green;
+    display: grid;
+    grid-template-columns: 2fr 300px;
+    grid-template-rows:  100px 100px 100px 100px 100px;
+    gap: 10px;
+    padding-left: 10px;
+}
+
+
+.roard1{
+
+    grid-row: 1/5;
+    position: relative;
+    padding-top: 10px;
+}
+
+.roard1 img{
+    width: 500px;
+    height: 230px;
+}
+.month{
+    position: absolute;
+    top: 250px;
+    left: 5px;
+    font-size: 12px;
+    color: #6e6e6e;
+}
+.desti{
+    position: absolute;
+    top: 270px;
+    left: 5px;
+    font-size: 15px;
+    font-weight: bold;
+    text-align: left;
+}
+
+
+.months{
+    position: absolute;
+    top: 320px;
+    left: 5px;
+    text-align: left;
+    font-size: 15px;
+    color: #6e6e6e;
+
+}
+.views{
+    position: absolute;
+    top: 390px;
+    left: 5px;
+    padding: 5px 20px;
+    background-color: #fff;
+    color: black;
+    border: none;
+    border-bottom: 2px solid black;
+}
+
+
+.roard2{
+  
+    position: relative;
+    position: relative;
+    display: flex;
+    padding-top: 10px;
+   
+}
+
+
+
+.kill{
+    font-weight: bold;
+}
+.march{
+        font-size: 15px;
+    color: #6e6e6e;
+}
+.contain{
+    display: flex;
+    flex-direction: column;
+    position: absolute;
+    top: 10px;
+    left: 150px;
+    gap: 10px;
+}
+.roard3{
+   
+    position: relative;
+    display: flex;
+    padding-top: 10px;
+
+   
+}
+.hidden{
+    position: absolute;
+    left: 150px;
+    top: 10px;
+    font-size: 14px;
+    font-weight: bold;
+
+}
+.june{
+    position: absolute;
+    top: 60px;
+    left: 150px;
+    font-size: 15px;
+    color: #6e6e6e;
+}
+
+.roard4{
+   
+    position: relative;
+    display: flex;
+    padding-top: 10px;
+
+    
+}
+.roard5{
+    
+    position: relative;
+    display: flex;
+    padding-top: 10px;
+
+  
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+.grid-container2{
+height: 450px;
+width: 35%;
+padding: 20px 10px 0 10px;
+ border: 1px solid #d6d6d6;
+position: absolute;
+top: 50px;
+right: 20px;
+display: grid;
+grid-template-columns: 1fr;
+grid-template-rows: repeat(3,120px);
+gap: 20px ;
+}
+.item1{
+ 
+    display: flex;
+    position: relative;
+}
+.item1 img{
+    width: 200px;
+}
+.vocation{
+    position: absolute;
+    top: 10px;
+    left: 250px;
+    font-weight: bold;
+}
+.oct{
+    position: absolute;
+    top: 70px;
+    left: 250px;
+}
+.item2{
+  
+     display: flex;
+    position: relative;
+}
+.item2 img{
+    width: 200px;
+
+}
+.item3{
+    
+     display: flex;
+    position: relative;
+}
+.item3 img{
+    width: 200px;
+
+}
+
+/* <!-- catogary section end here  --> */
+/* footer start here  */
+
+.foot{
+    height: 200px;
+    width: 100%;
+    background-color: black;
+    color: white;
+    position: relative;
+}
+.author{
+    position: absolute;
+    top: 80px;
+    left: 50px;
+}
+.media{
+    display: flex;
+    justify-content: end;
+    position: absolute;
+    gap: 30px;
+    top: 60px;
+    right: 100px;
+}
+.fb{
+display: flex;
+flex-direction: column;
+}
+.tweet{
+display: flex;
+flex-direction: column;
+}
+.insta{
+display: flex;
+flex-direction: column;
+}
+.xchat{
+display: flex;
+flex-direction: column;
+}
+.fb img{
+    height: 20px;
+    width: 20px;
+}
+.tweet img{
+    height: 20px;
+    width: 20px;
+}
+.insta img{
+height: 20px;
+    width: 20px;
+}
+.xchat img{
+height: 20px;
+    width: 20px;
+}
+
+/* ------------------------------ */
+/*          480px ↓              */
+/* ------------------------------ */
+@media (max-width: 480px){
+
+    .logo img{
+        width: 160px;
+    }
+
+    .hero{
+        height: 300px;
+    }
+
+    .btn2{
+        padding: 8px 12px;
+        font-size: 14px;
+    }
+
+    .image-section{
+        grid-template-columns: 1fr;
+    }
+
+    .blog-card{
+        padding: 10px;
+    }
+
+    .card-one img{
+        width: 100%;
+        height: auto;
+    }
+
+    .banner{
+        height: 250px;
+    }
+
+    .banner::before{
+        height: 250px;
+    }
+
+    .catagory ul{
+        gap: 10px;
+        font-size: 12px;
+    }
+
+    .foot{
+        padding: 20px 10px;
+    }
+}
+
+
